@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Artefact strings in Vietnamese. Untranslated strings fall back to US English. -->
 <resources>
-    <string name="open_with">Mở bằng Artefact</string>
+    <string name="open_with">Mở bằng Rachid Legal Pro</string>
 
     <!-- Shared: buttons and words used on many screens -->
     <string name="common_ok">OK</string>

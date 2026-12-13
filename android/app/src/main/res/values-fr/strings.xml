@@ -15,7 +15,7 @@
     <string name="settings_home_categories_body">Choisissez les puces affichées sur l\'accueil et leur ordre. Désactivez-les toutes pour un accueil plus simple, sans puces.</string>
     <string name="home_category_move_up">Monter</string>
     <string name="home_category_move_down">Descendre</string>
-    <string name="open_with">Ouvrir dans Artefact</string>
+    <string name="open_with">Ouvrir dans Rachid Legal Pro</string>
 
     <!-- Shared: buttons and words used on many screens -->
     <string name="common_ok">OK</string>

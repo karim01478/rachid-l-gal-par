@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Artefact strings in Simplified Chinese. -->
 <resources>
-    <string name="open_with">在 Artefact 中打开</string>
+    <string name="open_with">在 Rachid Legal Pro 中打开</string>
 
     <!-- Shared: buttons and words used on many screens -->
     <string name="common_ok">确定</string>

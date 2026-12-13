@@ -272,7 +272,7 @@ android {
     ndkVersion = "29.0.14206865"
 
     defaultConfig {
-        applicationId = "com.chethan616.clearpdf"
+        applicationId = "ma.rachid.legalpro"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         minSdk = minApi
         targetSdk = 37

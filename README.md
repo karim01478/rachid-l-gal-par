@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="docs/media/artefact-icon.png" alt="Artefact app icon" width="112">
+<img src="docs/media/artefact-icon.png" alt="Rachid Legal Pro app icon (upstream artwork pending replacement)" width="112">
 
-# Artefact
+# Rachid Legal Pro
 
-### Free, open-source PDF reader and document editor for Android. Previously known as ClearPDF.
+### Moroccan legal workspace for Android — built on the open-source Artefact document engine.
 
-Read, sign and edit PDFs, open and edit Word, Excel and PowerPoint files, and keep notes, to-do and shopping lists, photos and voice memos on one liquid-glass desk. No ads, no accounts, no internet: everything stays on your phone.
+Rachid Legal Pro is an independent Android application focused on legal case files, reports, contracts and document archiving. It retains the upstream Artefact document engine as its foundation. Core document processing is designed to remain on-device; optional network-connected features will be isolated and added only with explicit user consent. This repository is a work in progress.
 
 <p>
   <a href="https://trendshift.io/repositories/107392?utm_source=repository-badge&utm_medium=badge&utm_campaign=badge-repository-107392" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/107392" alt="Chethan616%2FClearPDF | Trendshift" width="250" height="55"/></a>

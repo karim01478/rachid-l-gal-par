@@ -22,7 +22,7 @@
     <string name="settings_home_categories_body">Elige qué chips muestra la pantalla de inicio y en qué orden. Desactívalos todos para un inicio más sencillo, sin chips.</string>
     <string name="home_category_move_up">Subir</string>
     <string name="home_category_move_down">Bajar</string>
-    <string name="open_with">Abrir con Artefact</string>
+    <string name="open_with">Abrir en Rachid Legal Pro</string>
 
     <!-- Shared: buttons and words used on many screens -->
     <string name="common_ok">Aceptar</string>

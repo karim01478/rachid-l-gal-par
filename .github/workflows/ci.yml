@@ -1,4 +1,4 @@
-# Checks for every pull request and every push to main: the engine's bridge is linted and tested,
+# Checks for every pull request and every branch push: the engine's bridge is linted and tested,
 # and the app is built (a debug APK, kept as the run's artifact) and its unit tests run. A pull
 # request from a fork runs with no secrets: nothing here needs any.
 name: CI
@@ -6,7 +6,7 @@ name: CI
 on:
   pull_request:
   push:
-    branches: [main]
+    branches: ['**']
   workflow_dispatch:
 
 permissions:

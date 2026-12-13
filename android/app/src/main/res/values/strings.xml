@@ -11,7 +11,7 @@
 -->
 <resources>
     <string name="app_name" translatable="false">Rachid Legal Pro</string>
-    <string name="open_with">Open in Artefact</string>
+    <string name="open_with">Open in Rachid Legal Pro</string>
 
     <!-- Shared: buttons and words used on many screens -->
     <string name="common_ok">OK</string>
